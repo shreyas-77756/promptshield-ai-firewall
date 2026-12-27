@@ -9,13 +9,13 @@ A browser-based prompt injection firewall and red-teaming sandbox for testing ho
 
 ## Screenshots & Live Demo
 
-- **Live Demo:** `[Add deployed Vercel / Netlify URL]`
+ - **Live Demo:** https://promptshield-ai-firewall.vercel.app/
 
 | Sandbox (Blocked Attack + Live Inspector) | Analytics & Logs | Custom Rules |
 | :---: | :---: | :---: |
 | ![Sandbox](docs/sandbox.png) | ![Analytics](docs/analytics.png) | ![Custom Rules](docs/custom-rules.png) |
 
-*(Add screenshots to `docs/sandbox.png`, `docs/analytics.png`, and `docs/custom-rules.png` once captured.)*
+
 
 ---
 
